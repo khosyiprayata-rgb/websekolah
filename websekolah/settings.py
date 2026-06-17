@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-em8n#sgy*6fefot@yy_+a1!qny9jz@tr$is9v41odmlp#pif2^
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'Khosyi135.pythonanywhere.com'
+    'Khosyi_2010.pythonanywhere.com'
 ]
 
 
